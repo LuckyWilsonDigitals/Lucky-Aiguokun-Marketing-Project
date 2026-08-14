@@ -1,0 +1,26 @@
+HOW TO ADD YOUR MEDIA
+=====================
+Drop image files into this folder (assets/media/) using the EXACT names below
+(lowercase, .png / .jpg / .jpeg / .webp all work). No code editing needed —
+each image automatically appears in its section and replaces the
+"Evidence required" placeholder. Remove the file and the placeholder returns.
+
+On GitHub: open the repo -> assets/media -> "Add file" -> "Upload files" ->
+drag your images -> Commit. Render redeploys the site automatically (~1 min).
+
+FILENAME                     WHERE IT APPEARS
+profile-photo.jpg            About page — your portrait
+twistfizz-seo.png            TwistFizz case study — SEO section (GA4 / Search Console)
+twistfizz-google-ads.png     TwistFizz — Paid media (redacted Google Ads view)
+twistfizz-meta-ads.png       TwistFizz — Paid media (redacted Meta Ads Manager view)
+twistfizz-social.png         TwistFizz — Social & content (top posts / analytics)
+twistfizz-email.png          TwistFizz — Email/CRM (newsletter example or report)
+twistfizz-analytics.png      TwistFizz — Analytics (Looker Studio / GA4 dashboard)
+setlwork-landing.png         Setlwork — Funnel & growth (landing page screenshot)
+tinkasave-app.png            TinkaSave — Product strategy (app screenshots)
+
+TIPS
+- Redact anything commercially sensitive before uploading.
+- Keep images under ~500 KB where possible (export at 1600px wide max).
+- Want a new media slot somewhere else? Add data-media="your-name" to any
+  element in the HTML, then upload assets/media/your-name.png.

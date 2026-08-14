@@ -1,0 +1,13 @@
+# Render Blueprint — deploys this folder as a free static site.
+# Docs: https://render.com/docs/static-sites
+services:
+  - type: web
+    name: lucky-aiguokun-portfolio
+    runtime: static
+    staticPublishPath: .
+    buildCommand: ""
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+    routes: []
