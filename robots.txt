@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://luckyaiguokun.onrender.com/sitemap.xml
+Sitemap: https://lucky-aiguokun-portfolio.onrender.com/sitemap.xml
